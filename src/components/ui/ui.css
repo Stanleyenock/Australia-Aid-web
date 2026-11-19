@@ -1,0 +1,3 @@
+.reusable-card { border: 1px solid var(--line, #d9dfdc); border-radius: 8px; background: #fff; padding: 1.25rem; }
+.reusable-field { display: grid; gap: .5rem; font-weight: 600; }
+.reusable-field input { min-height: 44px; border: 1px solid #cbd4d0; border-radius: 4px; padding: .65rem .8rem; font-weight: 400; }
